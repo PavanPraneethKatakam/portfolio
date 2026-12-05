@@ -15,10 +15,22 @@
     "Lately my focus is the security of AI agents — making sure that when an LLM calls a tool, something checks the call before it runs. I care about numbers I can defend: pre-registered gates, held-out test sets, and test suites that pass on a fresh clone."
   ],
   "stats": [
-    { "value": "1,111", "label": "tests passing in the MCP gateway" },
-    { "value": "0.990", "label": "attack recall, 1.2% benign FPR" },
-    { "value": "75,727", "label": "wind turbines in a 3NF MySQL + ML system" },
-    { "value": "0.930", "label": "Dice on ISIC 2018 lesion segmentation" }
+    {
+      "value": "1,111",
+      "label": "tests passing in the MCP gateway"
+    },
+    {
+      "value": "0.990",
+      "label": "attack recall, 1.2% benign FPR"
+    },
+    {
+      "value": "75,727",
+      "label": "wind turbines in a 3NF MySQL + ML system"
+    },
+    {
+      "value": "0.930",
+      "label": "Dice on ISIC 2018 lesion segmentation"
+    }
   ],
   "projects": [
     {
@@ -36,15 +48,45 @@
         "Across 1,000 end-to-end traces: attack recall 0.79 → 0.990, injection recall 0.000 → 1.000, benign FPR 1.2%, 14.5 ms mean latency per call."
       ],
       "metrics": [
-        { "value": "0.990", "label": "attack recall" },
-        { "value": "1.2%", "label": "benign FPR" },
-        { "value": "14.5 ms", "label": "latency / call" },
-        { "value": "1,111", "label": "tests passing" }
+        {
+          "value": "0.990",
+          "label": "attack recall"
+        },
+        {
+          "value": "1.2%",
+          "label": "benign FPR"
+        },
+        {
+          "value": "14.5 ms",
+          "label": "latency / call"
+        },
+        {
+          "value": "1,111",
+          "label": "tests passing"
+        }
       ],
-      "stack": ["Python", "FastAPI", "LangGraph", "DistilBERT", "scikit-learn", "Redis", "SQLite", "OpenTelemetry", "Docker", "Keycloak/OIDC", "Azure"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "DistilBERT",
+        "scikit-learn",
+        "Redis",
+        "SQLite",
+        "OpenTelemetry",
+        "Docker",
+        "Keycloak/OIDC",
+        "Azure"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/mcp-security-gateway" },
-        { "label": "Interactive talk", "url": "https://github.com/PavanPraneethKatakam/mcp-gateway-presentation" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/mcp-security-gateway"
+        },
+        {
+          "label": "Interactive talk",
+          "url": "https://github.com/PavanPraneethKatakam/mcp-gateway-presentation"
+        }
       ]
     },
     {
@@ -62,13 +104,35 @@
         "272 checks across five test suites, plus a verified mysqldump restore."
       ],
       "metrics": [
-        { "value": "0.949", "label": "test R²" },
-        { "value": "75,727", "label": "turbines" },
-        { "value": "272", "label": "checks passing" }
+        {
+          "value": "0.949",
+          "label": "test R²"
+        },
+        {
+          "value": "75,727",
+          "label": "turbines"
+        },
+        {
+          "value": "272",
+          "label": "checks passing"
+        }
       ],
-      "stack": ["MySQL 8", "Python", "SQLAlchemy", "pandas", "scikit-learn", "Plotly", "Streamlit", "Docker", "GitHub Actions"],
+      "stack": [
+        "MySQL 8",
+        "Python",
+        "SQLAlchemy",
+        "pandas",
+        "scikit-learn",
+        "Plotly",
+        "Streamlit",
+        "Docker",
+        "GitHub Actions"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/fleckjr/-uswtdb-wind-turbine-capacity-analysis" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fleckjr/-uswtdb-wind-turbine-capacity-analysis"
+        }
       ]
     },
     {
@@ -84,13 +148,32 @@
         "Streamlit + Gradio apps with ABCDE metrics, lesion geometry, Grad-CAM heatmaps, longitudinal tracking and PDF reports."
       ],
       "metrics": [
-        { "value": "0.930", "label": "Dice" },
-        { "value": "0.874", "label": "IoU" }
+        {
+          "value": "0.930",
+          "label": "Dice"
+        },
+        {
+          "value": "0.874",
+          "label": "IoU"
+        }
       ],
-      "stack": ["PyTorch", "Albumentations", "Grad-CAM", "Streamlit", "Gradio", "Hugging Face Spaces"],
+      "stack": [
+        "PyTorch",
+        "Albumentations",
+        "Grad-CAM",
+        "Streamlit",
+        "Gradio",
+        "Hugging Face Spaces"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/DermaScan" },
-        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/isic-segmentation" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/DermaScan"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://huggingface.co/spaces/pavanpraneeth/isic-segmentation"
+        }
       ]
     },
     {
@@ -107,10 +190,23 @@
         "Offline test suite of ~470 tests, including 96 security/sandbox tests."
       ],
       "metrics": [
-        { "value": "~470", "label": "tests" },
-        { "value": "96", "label": "sandbox tests" }
+        {
+          "value": "~470",
+          "label": "tests"
+        },
+        {
+          "value": "96",
+          "label": "sandbox tests"
+        }
       ],
-      "stack": ["Python", "Pydantic", "FastAPI", "SQLite", "Git worktrees", "Docker"],
+      "stack": [
+        "Python",
+        "Pydantic",
+        "FastAPI",
+        "SQLite",
+        "Git worktrees",
+        "Docker"
+      ],
       "links": []
     },
     {
@@ -123,10 +219,23 @@
         "Spatial (49 × 512) block5 features instead of a single flat vector, so each word attends to image regions.",
         "Streamlit app with 7×7 attention heatmaps per word, word clouds and side-by-side model comparison."
       ],
-      "stack": ["TensorFlow", "Keras", "VGG16/VGG19", "LSTM", "BLIP", "Streamlit"],
+      "stack": [
+        "TensorFlow",
+        "Keras",
+        "VGG16/VGG19",
+        "LSTM",
+        "BLIP",
+        "Streamlit"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/CaptionIQ" },
-        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/CaptionIQ" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/CaptionIQ"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://huggingface.co/spaces/pavanpraneeth/CaptionIQ"
+        }
       ]
     },
     {
@@ -139,10 +248,24 @@
         "5,000 synthetic MIMIC-like patients; Sentence-Transformers retrieval + FLAN-T5, with a local Ollama adapter.",
         "68.5% top-3 accuracy vs a 52.8% Markov baseline on the synthetic benchmark; ablations show the contribution of RAG and the LLM."
       ],
-      "stack": ["Python", "FastAPI", "Sentence-Transformers", "FLAN-T5", "Ollama", "Mermaid.js", "Docker"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Sentence-Transformers",
+        "FLAN-T5",
+        "Ollama",
+        "Mermaid.js",
+        "Docker"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/medical-diagnosis-ai" },
-        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/medical-diagnosis-ai" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/medical-diagnosis-ai"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://huggingface.co/spaces/pavanpraneeth/medical-diagnosis-ai"
+        }
       ]
     },
     {
@@ -155,7 +278,15 @@
         "Three-layer safety guardrails blocking factory reset, wipes and bulk deletion at the request, tool-argument and live-screen levels.",
         "HMAC-SHA256 + AES-256-GCM encrypted RPC discovered over mDNS; macOS companion for lock, volume, apps, Shortcuts and notification mirroring."
       ],
-      "stack": ["Kotlin", "Vosk", "LLM tool-calling", "AccessibilityService", "mDNS", "AES-GCM", "Swift"],
+      "stack": [
+        "Kotlin",
+        "Vosk",
+        "LLM tool-calling",
+        "AccessibilityService",
+        "mDNS",
+        "AES-GCM",
+        "Swift"
+      ],
       "links": []
     },
     {
@@ -169,7 +300,16 @@
         "Group passes, CSV import with de-duplication, staff roles, and 76 passing unit, workflow and Worker-runtime tests.",
         "Programmatic 300 DPI ticket generator and a one-hour 1080p generative fireworks-and-diyas video rendered with NumPy + FFmpeg."
       ],
-      "stack": ["Next.js", "React", "TypeScript", "Cloudflare Workers", "D1", "Drizzle", "Python", "FFmpeg"],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Cloudflare Workers",
+        "D1",
+        "Drizzle",
+        "Python",
+        "FFmpeg"
+      ],
       "links": []
     },
     {
@@ -182,7 +322,15 @@
         "Built in psiTurk with an animated Canvas scenario and synthesized speech; deployed on Render with PostgreSQL.",
         "Automated multi-persona test bots, MDMT and Godspeed trust scales, and an APA-7 PDF pipeline for the write-up."
       ],
-      "stack": ["psiTurk", "JavaScript", "Canvas", "Python", "PostgreSQL", "Docker", "Render"],
+      "stack": [
+        "psiTurk",
+        "JavaScript",
+        "Canvas",
+        "Python",
+        "PostgreSQL",
+        "Docker",
+        "Render"
+      ],
       "links": []
     },
     {
@@ -194,7 +342,12 @@
       "highlights": [
         "Feature pipelines from RNA folding (minimum free energy, base-pair probabilities) and sequence alignment over 47,163 test rows."
       ],
-      "stack": ["Python", "LightGBM", "ViennaRNA", "Biopython"],
+      "stack": [
+        "Python",
+        "LightGBM",
+        "ViennaRNA",
+        "Biopython"
+      ],
       "links": []
     },
     {
@@ -204,9 +357,17 @@
       "period": "Apr – May 2026",
       "summary": "BFS, DFS, Prim, Kruskal, Bellman-Ford and Dijkstra over 38 US cities, with a weather-risk and elevation-adjusted fuel model and a six-tab profiling dashboard.",
       "highlights": [],
-      "stack": ["Python", "Streamlit", "Plotly", "psutil"],
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Plotly",
+        "psutil"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/algo-pro-3" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/algo-pro-3"
+        }
       ]
     }
   ],
@@ -249,9 +410,70 @@
     }
   ],
   "skills": [
-    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "Kotlin", "Java", "C++", "SQL", "Go", "Bash"] },
-    { "group": "ML & AI", "items": ["PyTorch", "TensorFlow/Keras", "scikit-learn", "Transformers", "LangGraph", "RAG", "LightGBM"] },
-    { "group": "Backend & Data", "items": ["FastAPI", "Node.js", "MySQL", "PostgreSQL", "SQLite", "Redis", "SQLAlchemy", "pandas"] },
-    { "group": "Infra & Deploy", "items": ["Docker", "GitHub Actions", "Cloudflare Workers", "Azure", "Render", "Hugging Face Spaces", "Streamlit"] }
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Kotlin",
+        "Java",
+        "SQL",
+        "Bash"
+      ]
+    },
+    {
+      "group": "ML & AI",
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "scikit-learn",
+        "Transformers",
+        "LangGraph",
+        "RAG",
+        "LightGBM",
+        "Albumentations"
+      ]
+    },
+    {
+      "group": "Backend & Web",
+      "items": [
+        "FastAPI",
+        "Pydantic",
+        "Node.js",
+        "Express",
+        "Next.js",
+        "React",
+        "Prisma",
+        "Drizzle ORM",
+        "Playwright"
+      ]
+    },
+    {
+      "group": "Data",
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "SQLite",
+        "Redis",
+        "SQLAlchemy",
+        "pandas",
+        "NumPy"
+      ]
+    },
+    {
+      "group": "Infra & Deploy",
+      "items": [
+        "Docker",
+        "Docker Compose",
+        "GitHub Actions",
+        "Cloudflare Workers",
+        "Azure",
+        "Render",
+        "Hugging Face Spaces",
+        "Streamlit"
+      ]
+    }
   ]
 }

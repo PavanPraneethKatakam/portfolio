@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pavan Praneeth Katakam — ML &amp; AI Systems Engineer</title>
+  <meta name="description" content="Portfolio of Pavan Praneeth Katakam, ML &amp; AI systems engineer and MS CS student at Purdue University Northwest: AI agent security, ML systems, databases.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Pavan Praneeth Katakam — ML &amp; AI Systems Engineer">
+  <meta property="og:description" content="AI agent security, ML systems and databases: selected work by Pavan Praneeth Katakam.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pavan-praneeth-portfolio.onrender.com/">
+  <meta property="og:image" content="https://pavan-praneeth-portfolio.onrender.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pavan Praneeth Katakam — ML &amp; AI systems engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pavan Praneeth Katakam — ML &amp; AI Systems Engineer">
+  <meta name="twitter:description" content="AI agent security, ML systems and databases: selected work by Pavan Praneeth Katakam.">
+  <meta name="twitter:image" content="https://pavan-praneeth-portfolio.onrender.com/og.png">
+  <link rel="canonical" href="https://pavan-praneeth-portfolio.onrender.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__content">
+      <p class="loader__line" id="loader-line">inspecting page…</p>
+      <div class="loader__ticks" aria-hidden="true">
+        <span class="loader__tick" title="tool risk"></span>
+        <span class="loader__tick" title="scope"></span>
+        <span class="loader__tick" title="dlp"></span>
+        <span class="loader__tick" title="injection"></span>
+        <span class="loader__tick" title="anomaly"></span>
+        <span class="loader__tick" title="external"></span>
+      </div>
+      <p class="loader__verdict" id="loader-verdict">
+        <span class="tier tier--allow-d">ALLOWED</span>
+      </p>
+    </div>
+    <div class="loader__counter" id="loader-counter">000</div>
+  </div>
+
+  <div class="progress" aria-hidden="true">
+    <span class="progress__seg progress__seg--allow"></span>
+    <span class="progress__seg progress__seg--log"></span>
+    <span class="progress__seg progress__seg--approve"></span>
+    <span class="progress__seg progress__seg--block"></span>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__box">
+      <span class="cursor__label"></span>
+    </span>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a class="site-header__mark" href="#top">
+      <span class="site-header__mark-text">PPK</span>
+      <span class="site-header__tagline">ML &amp; AI systems</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul class="site-nav__list">
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="#work" data-tier="allow">
+            <span class="site-nav__indicator" aria-hidden="true"></span>
+            <span class="site-nav__text" data-roll>Work</span>
+          </a>
+        </li>
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="#also" data-tier="log">
+            <span class="site-nav__indicator" aria-hidden="true"></span>
+            <span class="site-nav__text" data-roll>Also</span>
+          </a>
+        </li>
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="#record" data-tier="approve">
+            <span class="site-nav__indicator" aria-hidden="true"></span>
+            <span class="site-nav__text" data-roll>Record</span>
+          </a>
+        </li>
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="#skills" data-tier="allow">
+            <span class="site-nav__indicator" aria-hidden="true"></span>
+            <span class="site-nav__text" data-roll>Skills</span>
+          </a>
+        </li>
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="#contact" data-tier="block">
+            <span class="site-nav__indicator" aria-hidden="true"></span>
+            <span class="site-nav__text" data-roll>Contact</span>
+          </a>
+        </li>
+      </ul>
+      <a class="btn btn--outline" href="resume.pdf" target="_blank" rel="noopener" data-magnetic>
+        <span data-roll>Resume</span>
+      </a>
+      <a class="btn btn--outline site-nav__email" href="mailto:praneethkataka@gmail.com" data-magnetic>
+        <span data-roll>Email me</span>
+      </a>
+    </nav>
+    <button class="site-header__menu-btn" id="menu-open" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent inert aria-hidden="true">
+    <div class="menu__top">
+      <span class="menu__mark">PPK</span>
+      <button class="btn btn--outline-inverse menu__close" id="menu-close" type="button">Close</button>
+    </div>
+    <nav class="menu__nav" aria-label="Menu">
+      <ol class="menu__list">
+        <li class="menu__item">
+          <a class="menu__link" href="#work">
+            <span class="menu__num">01</span>
+            <span class="menu__line"><span class="menu__text">Work</span></span>
+          </a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#also">
+            <span class="menu__num">02</span>
+            <span class="menu__line"><span class="menu__text">Also</span></span>
+          </a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#record">
+            <span class="menu__num">03</span>
+            <span class="menu__line"><span class="menu__text">Record</span></span>
+          </a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#skills">
+            <span class="menu__num">04</span>
+            <span class="menu__line"><span class="menu__text">Skills</span></span>
+          </a>
+        </li>
+        <li class="menu__item">
+          <a class="menu__link" href="#contact">
+            <span class="menu__num">05</span>
+            <span class="menu__line"><span class="menu__text">Contact</span></span>
+          </a>
+        </li>
+      </ol>
+    </nav>
+    <div class="menu__meta" id="menu-meta">
+      <a class="menu__meta-link" href="mailto:praneethkataka@gmail.com">praneethkataka@gmail.com</a>
+      <a class="menu__meta-link" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="menu__meta-link" href="https://github.com/PavanPraneethKatakam" target="_blank" rel="noopener noreferrer">GitHub<span class="ext" aria-hidden="true"> ↗</span></a>
+    </div>
+    <p class="menu__location" id="menu-location"></p>
+  </div>
+
+  <main id="main">
+    <noscript>
+      <p class="noscript">Email praneethkataka@gmail.com · github.com/PavanPraneethKatakam</p>
+    </noscript>
+
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__meta">
+        <span class="hero__meta-item" id="hero-role"></span>
+        <span class="hero__meta-item" id="hero-location"></span>
+      </div>
+
+      <h1 class="hero__name" id="hero-title">
+        <span class="hero__line"><span class="hero__line-inner">Pavan</span></span>
+        <span class="hero__line hero__line--indent-1 hero__line--italic"><span class="hero__line-inner">Praneeth</span></span>
+        <span class="hero__line hero__line--indent-2"><span class="hero__line-inner">Katakam</span><span class="hero__bar" aria-hidden="true"></span></span>
+      </h1>
+
+      <div class="hero__body">
+        <div class="hero__intro">
+          <p class="hero__tagline" id="hero-tagline"></p>
+          <p class="hero__status" id="hero-status">
+            <span class="hero__status-dot" aria-hidden="true"></span>
+            <span class="hero__status-text" id="hero-status-text"></span>
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--fill" href="#work" data-magnetic>
+              <span data-roll>See the work</span>
+            </a>
+            <a class="btn btn--outline" href="resume.pdf" target="_blank" rel="noopener" data-magnetic>
+              <span data-roll>Resume</span>
+            </a>
+            <a class="btn btn--outline" href="mailto:praneethkataka@gmail.com" data-magnetic>
+              <span data-roll>Email me</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__trace-wrap">
+          <div class="trace" aria-hidden="true">
+            <span class="trace__input"></span>
+            <div class="trace__rails">
+              <div class="trace__rail trace__rail--allow">
+                <span class="tier tier--allow">ALLOW</span>
+              </div>
+              <div class="trace__rail trace__rail--log">
+                <span class="tier tier--log">LOG</span>
+              </div>
+              <div class="trace__rail trace__rail--approve">
+                <span class="tier tier--approve">APPROVE</span>
+              </div>
+              <div class="trace__rail trace__rail--block">
+                <span class="tier tier--block">BLOCK</span>
+              </div>
+            </div>
+            <div class="trace__gate">
+              <span class="trace__gate-label">gateway</span>
+              <div class="trace__analyzers">
+                <div class="trace__analyzer">
+                  <span class="trace__analyzer-label">tool risk</span>
+                  <span class="trace__analyzer-box"></span>
+                </div>
+                <div class="trace__analyzer">
+                  <span class="trace__analyzer-label">scope</span>
+                  <span class="trace__analyzer-box"></span>
+                </div>
+                <div class="trace__analyzer">
+                  <span class="trace__analyzer-label">dlp</span>
+                  <span class="trace__analyzer-box"></span>
+                </div>
+                <div class="trace__analyzer">
+                  <span class="trace__analyzer-label">injection</span>
+                  <span class="trace__analyzer-box"></span>
+                </div>
+                <div class="trace__analyzer">
+                  <span class="trace__analyzer-label">anomaly</span>
+                  <span class="trace__analyzer-box"></span>
+                </div>
+                <div class="trace__analyzer">
+                  <span class="trace__analyzer-label">external</span>
+                  <span class="trace__analyzer-box"></span>
+                </div>
+              </div>
+            </div>
+            <div class="trace__chips" id="trace-chips"></div>
+          </div>
+          <p class="sr-only">Decorative diagram: example tool calls pass a checkpoint and are allowed, logged, held for approval or blocked.</p>
+          <p class="trace__caption">illustrative trace</p>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#brief">
+        <span data-roll>scroll</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        <span class="hero__scroll-arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <section class="section brief" id="brief" aria-labelledby="brief-title">
+      <div class="section__inner">
+        <header class="sec-head">
+          <span class="sec-head__rule rule" aria-hidden="true"></span>
+          <div class="sec-head__row">
+            <p class="sec-head__label">
+              <span class="tier tier--log">LOG</span>
+              <span class="sec-head__label-text">the brief</span>
+            </p>
+            <p class="sec-head__count" aria-hidden="true">§ 01</p>
+          </div>
+          <h2 class="sr-only" id="brief-title">The brief</h2>
+        </header>
+        <div class="brief__grid">
+          <div class="brief__margin">
+            <span class="brief__sticky">Brief</span>
+          </div>
+          <div class="brief__copy" id="brief-copy"></div>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <section class="work on-ink" id="work" aria-labelledby="work-title">
+      <div class="work-pin">
+        <header class="sec-head sec-head--work">
+          <span class="sec-head__rule rule" aria-hidden="true"></span>
+          <div class="sec-head__row">
+            <p class="sec-head__label">
+              <span class="tier tier--allow-d">ALLOW</span>
+              <span class="sec-head__label-text">selected work</span>
+            </p>
+            <p class="sec-head__count" aria-hidden="true">§ 02</p>
+          </div>
+          <h2 class="sec-head__title" id="work-title">Four things I'd show first.</h2>
+        </header>
+        <div class="track" id="featured-track"></div>
+        <div class="work-hud">
+          <button class="work-hud__arrow" id="work-prev" type="button" aria-label="Previous case">←</button>
+          <div class="work-hud__tabs" id="work-tabs" role="group" aria-label="Featured cases"></div>
+          <button class="work-hud__arrow" id="work-next" type="button" aria-label="Next case">→</button>
+          <div class="work-hud__bar" aria-hidden="true">
+            <span class="work-hud__seg work-hud__seg--allow"></span>
+            <span class="work-hud__seg work-hud__seg--log"></span>
+            <span class="work-hud__seg work-hud__seg--approve"></span>
+            <span class="work-hud__seg work-hud__seg--block"></span>
+          </div>
+          <span class="work-hud__cue">scroll →</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section also" id="also" aria-labelledby="also-title">
+      <div class="section__inner">
+        <header class="sec-head">
+          <span class="sec-head__rule rule" aria-hidden="true"></span>
+          <div class="sec-head__row">
+            <p class="sec-head__label">
+              <span class="tier tier--log">LOG</span>
+              <span class="sec-head__label-text">also shipped</span>
+            </p>
+            <p class="sec-head__count" aria-hidden="true">§ 03</p>
+          </div>
+          <h2 class="sec-head__title" id="also-title">The rest of the notebook.</h2>
+        </header>
+        <div class="ledger" id="ledger"></div>
+      </div>
+    </section>
+
+    <section class="section record" id="record" aria-labelledby="record-title">
+      <div class="section__inner">
+        <header class="sec-head">
+          <span class="sec-head__rule rule" aria-hidden="true"></span>
+          <div class="sec-head__row">
+            <p class="sec-head__label">
+              <span class="tier tier--approve">APPROVE</span>
+              <span class="sec-head__label-text">the record</span>
+            </p>
+            <p class="sec-head__count" aria-hidden="true">§ 04</p>
+          </div>
+          <h2 class="sec-head__title" id="record-title">The record.</h2>
+        </header>
+        <div class="record__grid">
+          <div class="record__col record__col--experience">
+            <p class="record__label">Experience</p>
+            <div class="timeline" id="timeline"></div>
+          </div>
+          <div class="record__col record__col--education">
+            <p class="record__label">Education</p>
+            <div class="education" id="education-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="section__inner">
+        <header class="sec-head">
+          <span class="sec-head__rule rule" aria-hidden="true"></span>
+          <div class="sec-head__row">
+            <p class="sec-head__label">
+              <span class="tier tier--allow">ALLOW</span>
+              <span class="sec-head__label-text">toolkit</span>
+            </p>
+            <p class="sec-head__count" aria-hidden="true">§ 05</p>
+          </div>
+          <h2 class="sec-head__title" id="skills-title">What's in the toolbox.</h2>
+        </header>
+        <div class="skills" id="skills-list"></div>
+      </div>
+    </section>
+
+    <section class="contact on-ink" id="contact" aria-labelledby="contact-title">
+      <div class="section__inner">
+        <header class="sec-head">
+          <span class="sec-head__rule rule" aria-hidden="true"></span>
+          <div class="sec-head__row">
+            <p class="sec-head__label sec-head__label--contact">
+              <span class="tier tier--block-d sec-head__label-strike">BLOCK</span>
+              <span class="sec-head__label-text sec-head__label-strike">spam</span>
+              <span class="tier tier--allow-d">ALLOW</span>
+              <span class="sec-head__label-text">you</span>
+            </p>
+            <p class="sec-head__count" aria-hidden="true">§ 06</p>
+          </div>
+          <h2 class="contact__title" id="contact-title">
+            <span class="contact__line"><span class="contact__line-inner">Say hello.</span></span>
+            <span class="contact__line contact__line--italic"><span class="contact__line-inner">It'll be allowed.</span></span>
+          </h2>
+        </header>
+        <div class="contact__grid">
+          <div class="contact__main">
+            <a class="contact__email" href="mailto:praneethkataka@gmail.com" data-magnetic>
+              <span data-roll>praneethkataka@gmail.com</span>
+            </a>
+            <div class="contact__copy">
+              <button class="btn btn--outline-inverse" id="copy-email" type="button" data-cursor-label="COPY" data-magnetic>
+                <span data-roll>Copy address</span>
+              </button>
+              <a class="btn btn--outline" href="resume.pdf" target="_blank" rel="noopener" data-magnetic>
+                <span data-roll>Resume</span>
+              </a>
+              <span class="sr-only" id="copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="contact__aside">
+            <div class="contact__links" id="contact-links"></div>
+            <p class="contact__meta" id="contact-meta"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-ink">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy">© 2026 Pavan Praneeth Katakam</p>
+      <p class="site-footer__note">Every request on this page was allowed.</p>
+      <button class="site-footer__top" type="button" data-magnetic>
+        <span data-roll>Back to top ↑</span>
+      </button>
+    </div>
+    <div class="site-footer__bars" aria-hidden="true">
+      <span class="site-footer__bar site-footer__bar--allow"></span>
+      <span class="site-footer__bar site-footer__bar--log"></span>
+      <span class="site-footer__bar site-footer__bar--approve"></span>
+      <span class="site-footer__bar site-footer__bar--block"></span>
+    </div>
+  </footer>
+</body>
+</html>

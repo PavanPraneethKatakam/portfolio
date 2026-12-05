@@ -15,10 +15,22 @@ const CONTENT = {
     "Lately my focus is the security of AI agents — making sure that when an LLM calls a tool, something checks the call before it runs. I care about numbers I can defend: pre-registered gates, held-out test sets, and test suites that pass on a fresh clone."
   ],
   "stats": [
-    { "value": "1,111", "label": "tests passing in the MCP gateway" },
-    { "value": "0.990", "label": "attack recall, 1.2% benign FPR" },
-    { "value": "75,727", "label": "wind turbines in a 3NF MySQL + ML system" },
-    { "value": "0.930", "label": "Dice on ISIC 2018 lesion segmentation" }
+    {
+      "value": "1,111",
+      "label": "tests passing in the MCP gateway"
+    },
+    {
+      "value": "0.990",
+      "label": "attack recall, 1.2% benign FPR"
+    },
+    {
+      "value": "75,727",
+      "label": "wind turbines in a 3NF MySQL + ML system"
+    },
+    {
+      "value": "0.930",
+      "label": "Dice on ISIC 2018 lesion segmentation"
+    }
   ],
   "projects": [
     {
@@ -36,15 +48,45 @@ const CONTENT = {
         "Across 1,000 end-to-end traces: attack recall 0.79 → 0.990, injection recall 0.000 → 1.000, benign FPR 1.2%, 14.5 ms mean latency per call."
       ],
       "metrics": [
-        { "value": "0.990", "label": "attack recall" },
-        { "value": "1.2%", "label": "benign FPR" },
-        { "value": "14.5 ms", "label": "latency / call" },
-        { "value": "1,111", "label": "tests passing" }
+        {
+          "value": "0.990",
+          "label": "attack recall"
+        },
+        {
+          "value": "1.2%",
+          "label": "benign FPR"
+        },
+        {
+          "value": "14.5 ms",
+          "label": "latency / call"
+        },
+        {
+          "value": "1,111",
+          "label": "tests passing"
+        }
       ],
-      "stack": ["Python", "FastAPI", "LangGraph", "DistilBERT", "scikit-learn", "Redis", "SQLite", "OpenTelemetry", "Docker", "Keycloak/OIDC", "Azure"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "DistilBERT",
+        "scikit-learn",
+        "Redis",
+        "SQLite",
+        "OpenTelemetry",
+        "Docker",
+        "Keycloak/OIDC",
+        "Azure"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/mcp-security-gateway" },
-        { "label": "Interactive talk", "url": "https://github.com/PavanPraneethKatakam/mcp-gateway-presentation" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/mcp-security-gateway"
+        },
+        {
+          "label": "Interactive talk",
+          "url": "https://github.com/PavanPraneethKatakam/mcp-gateway-presentation"
+        }
       ]
     },
     {
@@ -62,13 +104,35 @@ const CONTENT = {
         "272 checks across five test suites, plus a verified mysqldump restore."
       ],
       "metrics": [
-        { "value": "0.949", "label": "test R²" },
-        { "value": "75,727", "label": "turbines" },
-        { "value": "272", "label": "checks passing" }
+        {
+          "value": "0.949",
+          "label": "test R²"
+        },
+        {
+          "value": "75,727",
+          "label": "turbines"
+        },
+        {
+          "value": "272",
+          "label": "checks passing"
+        }
       ],
-      "stack": ["MySQL 8", "Python", "SQLAlchemy", "pandas", "scikit-learn", "Plotly", "Streamlit", "Docker", "GitHub Actions"],
+      "stack": [
+        "MySQL 8",
+        "Python",
+        "SQLAlchemy",
+        "pandas",
+        "scikit-learn",
+        "Plotly",
+        "Streamlit",
+        "Docker",
+        "GitHub Actions"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/fleckjr/-uswtdb-wind-turbine-capacity-analysis" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fleckjr/-uswtdb-wind-turbine-capacity-analysis"
+        }
       ]
     },
     {
@@ -84,13 +148,32 @@ const CONTENT = {
         "Streamlit + Gradio apps with ABCDE metrics, lesion geometry, Grad-CAM heatmaps, longitudinal tracking and PDF reports."
       ],
       "metrics": [
-        { "value": "0.930", "label": "Dice" },
-        { "value": "0.874", "label": "IoU" }
+        {
+          "value": "0.930",
+          "label": "Dice"
+        },
+        {
+          "value": "0.874",
+          "label": "IoU"
+        }
       ],
-      "stack": ["PyTorch", "Albumentations", "Grad-CAM", "Streamlit", "Gradio", "Hugging Face Spaces"],
+      "stack": [
+        "PyTorch",
+        "Albumentations",
+        "Grad-CAM",
+        "Streamlit",
+        "Gradio",
+        "Hugging Face Spaces"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/DermaScan" },
-        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/isic-segmentation" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/DermaScan"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://huggingface.co/spaces/pavanpraneeth/isic-segmentation"
+        }
       ]
     },
     {
@@ -107,10 +190,23 @@ const CONTENT = {
         "Offline test suite of ~470 tests, including 96 security/sandbox tests."
       ],
       "metrics": [
-        { "value": "~470", "label": "tests" },
-        { "value": "96", "label": "sandbox tests" }
+        {
+          "value": "~470",
+          "label": "tests"
+        },
+        {
+          "value": "96",
+          "label": "sandbox tests"
+        }
       ],
-      "stack": ["Python", "Pydantic", "FastAPI", "SQLite", "Git worktrees", "Docker"],
+      "stack": [
+        "Python",
+        "Pydantic",
+        "FastAPI",
+        "SQLite",
+        "Git worktrees",
+        "Docker"
+      ],
       "links": []
     },
     {
@@ -123,10 +219,23 @@ const CONTENT = {
         "Spatial (49 × 512) block5 features instead of a single flat vector, so each word attends to image regions.",
         "Streamlit app with 7×7 attention heatmaps per word, word clouds and side-by-side model comparison."
       ],
-      "stack": ["TensorFlow", "Keras", "VGG16/VGG19", "LSTM", "BLIP", "Streamlit"],
+      "stack": [
+        "TensorFlow",
+        "Keras",
+        "VGG16/VGG19",
+        "LSTM",
+        "BLIP",
+        "Streamlit"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/CaptionIQ" },
-        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/CaptionIQ" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/CaptionIQ"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://huggingface.co/spaces/pavanpraneeth/CaptionIQ"
+        }
       ]
     },
     {
@@ -139,10 +248,24 @@ const CONTENT = {
         "5,000 synthetic MIMIC-like patients; Sentence-Transformers retrieval + FLAN-T5, with a local Ollama adapter.",
         "68.5% top-3 accuracy vs a 52.8% Markov baseline on the synthetic benchmark; ablations show the contribution of RAG and the LLM."
       ],
-      "stack": ["Python", "FastAPI", "Sentence-Transformers", "FLAN-T5", "Ollama", "Mermaid.js", "Docker"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Sentence-Transformers",
+        "FLAN-T5",
+        "Ollama",
+        "Mermaid.js",
+        "Docker"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/medical-diagnosis-ai" },
-        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/medical-diagnosis-ai" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/medical-diagnosis-ai"
+        },
+        {
+          "label": "Live demo",
+          "url": "https://huggingface.co/spaces/pavanpraneeth/medical-diagnosis-ai"
+        }
       ]
     },
     {
@@ -155,7 +278,15 @@ const CONTENT = {
         "Three-layer safety guardrails blocking factory reset, wipes and bulk deletion at the request, tool-argument and live-screen levels.",
         "HMAC-SHA256 + AES-256-GCM encrypted RPC discovered over mDNS; macOS companion for lock, volume, apps, Shortcuts and notification mirroring."
       ],
-      "stack": ["Kotlin", "Vosk", "LLM tool-calling", "AccessibilityService", "mDNS", "AES-GCM", "Swift"],
+      "stack": [
+        "Kotlin",
+        "Vosk",
+        "LLM tool-calling",
+        "AccessibilityService",
+        "mDNS",
+        "AES-GCM",
+        "Swift"
+      ],
       "links": []
     },
     {
@@ -169,7 +300,16 @@ const CONTENT = {
         "Group passes, CSV import with de-duplication, staff roles, and 76 passing unit, workflow and Worker-runtime tests.",
         "Programmatic 300 DPI ticket generator and a one-hour 1080p generative fireworks-and-diyas video rendered with NumPy + FFmpeg."
       ],
-      "stack": ["Next.js", "React", "TypeScript", "Cloudflare Workers", "D1", "Drizzle", "Python", "FFmpeg"],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Cloudflare Workers",
+        "D1",
+        "Drizzle",
+        "Python",
+        "FFmpeg"
+      ],
       "links": []
     },
     {
@@ -182,7 +322,15 @@ const CONTENT = {
         "Built in psiTurk with an animated Canvas scenario and synthesized speech; deployed on Render with PostgreSQL.",
         "Automated multi-persona test bots, MDMT and Godspeed trust scales, and an APA-7 PDF pipeline for the write-up."
       ],
-      "stack": ["psiTurk", "JavaScript", "Canvas", "Python", "PostgreSQL", "Docker", "Render"],
+      "stack": [
+        "psiTurk",
+        "JavaScript",
+        "Canvas",
+        "Python",
+        "PostgreSQL",
+        "Docker",
+        "Render"
+      ],
       "links": []
     },
     {
@@ -194,7 +342,12 @@ const CONTENT = {
       "highlights": [
         "Feature pipelines from RNA folding (minimum free energy, base-pair probabilities) and sequence alignment over 47,163 test rows."
       ],
-      "stack": ["Python", "LightGBM", "ViennaRNA", "Biopython"],
+      "stack": [
+        "Python",
+        "LightGBM",
+        "ViennaRNA",
+        "Biopython"
+      ],
       "links": []
     },
     {
@@ -204,9 +357,17 @@ const CONTENT = {
       "period": "Apr – May 2026",
       "summary": "BFS, DFS, Prim, Kruskal, Bellman-Ford and Dijkstra over 38 US cities, with a weather-risk and elevation-adjusted fuel model and a six-tab profiling dashboard.",
       "highlights": [],
-      "stack": ["Python", "Streamlit", "Plotly", "psutil"],
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Plotly",
+        "psutil"
+      ],
       "links": [
-        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/algo-pro-3" }
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PavanPraneethKatakam/algo-pro-3"
+        }
       ]
     }
   ],
@@ -249,10 +410,71 @@ const CONTENT = {
     }
   ],
   "skills": [
-    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "Kotlin", "Java", "C++", "SQL", "Go", "Bash"] },
-    { "group": "ML & AI", "items": ["PyTorch", "TensorFlow/Keras", "scikit-learn", "Transformers", "LangGraph", "RAG", "LightGBM"] },
-    { "group": "Backend & Data", "items": ["FastAPI", "Node.js", "MySQL", "PostgreSQL", "SQLite", "Redis", "SQLAlchemy", "pandas"] },
-    { "group": "Infra & Deploy", "items": ["Docker", "GitHub Actions", "Cloudflare Workers", "Azure", "Render", "Hugging Face Spaces", "Streamlit"] }
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Kotlin",
+        "Java",
+        "SQL",
+        "Bash"
+      ]
+    },
+    {
+      "group": "ML & AI",
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "Keras",
+        "scikit-learn",
+        "Transformers",
+        "LangGraph",
+        "RAG",
+        "LightGBM",
+        "Albumentations"
+      ]
+    },
+    {
+      "group": "Backend & Web",
+      "items": [
+        "FastAPI",
+        "Pydantic",
+        "Node.js",
+        "Express",
+        "Next.js",
+        "React",
+        "Prisma",
+        "Drizzle ORM",
+        "Playwright"
+      ]
+    },
+    {
+      "group": "Data",
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "SQLite",
+        "Redis",
+        "SQLAlchemy",
+        "pandas",
+        "NumPy"
+      ]
+    },
+    {
+      "group": "Infra & Deploy",
+      "items": [
+        "Docker",
+        "Docker Compose",
+        "GitHub Actions",
+        "Cloudflare Workers",
+        "Azure",
+        "Render",
+        "Hugging Face Spaces",
+        "Streamlit"
+      ]
+    }
   ]
 };
 
@@ -334,13 +556,22 @@ function renderHero() {
   const p = CONTENT.person;
 
   const roleEl = qs('#hero-role');
-  if (roleEl) roleEl.textContent = p.role;
+  if (roleEl) {
+    roleEl.textContent = '';
+    roleEl.textContent = p.role;
+  }
 
   const locEl = qs('#hero-location');
-  if (locEl) locEl.textContent = p.location;
+  if (locEl) {
+    locEl.textContent = '';
+    locEl.textContent = p.location;
+  }
 
   const statusEl = qs('#hero-status-text');
-  if (statusEl) statusEl.textContent = p.status;
+  if (statusEl) {
+    statusEl.textContent = '';
+    statusEl.textContent = p.status;
+  }
 
   const tagEl = qs('#hero-tagline');
   if (tagEl) {
@@ -737,7 +968,10 @@ function renderContact() {
 
 function renderMenu() {
   const loc = qs('#menu-location');
-  if (loc) loc.textContent = CONTENT.person.location;
+  if (loc) {
+    loc.textContent = '';
+    loc.textContent = CONTENT.person.location;
+  }
 
   const meta = qs('#menu-meta');
   if (meta) {
@@ -850,8 +1084,9 @@ function countUp(numEl, raw, opts) {
   if (!numEl) return;
   const options = opts || {};
   const p = parseCount(raw);
+  const finalText = String(raw);
   if (!ANIMATE) {
-    numEl.textContent = String(raw);
+    numEl.textContent = finalText;
     return;
   }
   const state = { n: 0 };
@@ -865,7 +1100,7 @@ function countUp(numEl, raw, opts) {
       numEl.textContent = p.prefix + fmtCount(state.n, p) + p.suffix;
     },
     onComplete: function () {
-      numEl.textContent = String(raw);
+      numEl.textContent = finalText;
     }
   });
 }
@@ -990,9 +1225,11 @@ function initHeader() {
         const focusInside = header.contains(doc.activeElement);
         if (y > 120 && down && !hidden && !focusInside && !menuOpen) {
           hidden = true;
-          g.to(header, { yPercent: -100, duration: 0.4, ease: 'power3.inOut', overwrite: true });
+          header.style.pointerEvents = 'none';
+          g.to(header, { yPercent: -110, duration: 0.4, ease: 'power3.inOut', overwrite: true });
         } else if ((!down || y <= 120) && hidden) {
           hidden = false;
+          header.style.pointerEvents = 'auto';
           g.to(header, { yPercent: 0, duration: 0.4, ease: 'power3.inOut', overwrite: true });
         }
       }
@@ -1000,6 +1237,7 @@ function initHeader() {
 
     header.addEventListener('focusin', function () {
       hidden = false;
+      header.style.pointerEvents = 'auto';
       g.to(header, { yPercent: 0, duration: 0.3, ease: 'power3.inOut', overwrite: true });
     });
   }
@@ -1739,15 +1977,15 @@ function initStats() {
 
     g.set(num, { color: MUTED });
 
-    if (!ST) { countUp(num, raw, { delay: i * 0.12 }); return; }
+    if (!ST) { countUp(num, raw, { duration: 0.6, delay: i * 0.05 }); return; }
 
     ST.create({
       trigger: value,
-      start: 'top 85%',
+      start: 'top 95%',
       once: true,
       onEnter: function () {
-        countUp(num, raw, { delay: i * 0.12 });
-        g.to(num, { color: INK, duration: 0.3, delay: 1.6 + i * 0.12 });
+        countUp(num, raw, { duration: 0.6, delay: i * 0.05 });
+        g.to(num, { color: INK, duration: 0.3, delay: 0.6 + i * 0.05 });
       }
     });
   });
@@ -1893,6 +2131,69 @@ function initFeatured() {
     }
   });
 
+  const tabsWrap = qs('#work-tabs');
+  const prevBtn = qs('#work-prev');
+  const nextBtn = qs('#work-next');
+  const featured = CONTENT.projects.filter(function (p) { return p.featured; });
+  let pinST = null;
+  let activeIdx = 0;
+
+  function setActiveTab(idx) {
+    const next = clamp(idx, 0, panels.length - 1);
+    activeIdx = next;
+    if (!tabsWrap) return;
+    qsa('.work-hud__tab', tabsWrap).forEach(function (tab, i) {
+      const on = i === next;
+      tab.classList.toggle('is-active', on);
+      if (on) tab.setAttribute('aria-current', 'true');
+      else tab.removeAttribute('aria-current');
+    });
+  }
+
+  function goToPanel(idx) {
+    const targetIdx = clamp(idx, 0, panels.length - 1);
+    setActiveTab(targetIdx);
+    if (html.classList.contains('has-pin') && pinST) {
+      const targetY = pinST.start + (targetIdx / Math.max(1, panels.length - 1)) * (pinST.end - pinST.start);
+      if (lenis) lenis.scrollTo(targetY, { duration: 1.1 });
+      else window.scrollTo({ top: targetY, behavior: 'smooth' });
+    } else {
+      panels[targetIdx].scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  if (tabsWrap) {
+    tabsWrap.textContent = '';
+    featured.forEach(function (p, i) {
+      const tab = el('button', 'work-hud__tab');
+      tab.type = 'button';
+      tab.setAttribute('aria-label', 'Case ' + (i + 1) + ': ' + p.title);
+      tab.textContent = pad2(i + 1);
+      tab.addEventListener('click', function () { goToPanel(i); });
+      tabsWrap.appendChild(tab);
+    });
+    setActiveTab(0);
+  }
+
+  if (prevBtn) {
+    prevBtn.addEventListener('click', function () { goToPanel(activeIdx - 1); });
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener('click', function () { goToPanel(activeIdx + 1); });
+  }
+
+  if ('IntersectionObserver' in window) {
+    const tabsIO = new IntersectionObserver(function (entries) {
+      if (html.classList.contains('has-pin')) return;
+      let best = null;
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting && (!best || entry.intersectionRatio > best.intersectionRatio)) best = entry;
+      });
+      if (best) setActiveTab(panels.indexOf(best.target));
+    }, { threshold: [0.25, 0.5, 0.75] });
+    panels.forEach(function (panel) { tabsIO.observe(panel); });
+  }
+
   if (!HAS_GSAP) {
     panels.forEach(function (p) {
       const s = qs('.sheet', p);
@@ -1909,15 +2210,14 @@ function initFeatured() {
     return;
   }
 
-  const indexEl = qs('#work-index');
   const hudSegs = qsa('.work-hud__seg');
   const hudCue = qs('.work-hud__cue');
 
   function updateHUD(progress) {
     const n = panels.length;
     const p = clamp(progress, 0, 1);
-    const idx = clamp(Math.round(p * (n - 1)) + 1, 1, n);
-    if (indexEl) indexEl.textContent = pad2(idx) + ' / ' + pad2(n);
+    const idx = clamp(Math.round(p * (n - 1)), 0, n - 1);
+    setActiveTab(idx);
     hudSegs.forEach(function (seg, i) {
       const local = clamp((p - i / n) * n, 0, 1);
       seg.style.transformOrigin = 'left center';
@@ -1970,6 +2270,7 @@ function initFeatured() {
         onUpdate: function (self) { updateHUD(self.progress); }
       }
     });
+    pinST = scrollTween.scrollTrigger;
 
     const workPin = qs('.work-pin');
     const onTrackFocusIn = function (e) {
@@ -2016,20 +2317,15 @@ function initFeatured() {
         });
       }
 
-      qsa('.metric__value', panel).forEach(function (value, mi) {
+      qsa('.metric__value', panel).forEach(function (value) {
         const num = qs('.metric__num', value);
         const raw = value.getAttribute('data-count');
-        ST.create({
-          trigger: value,
-          containerAnimation: scrollTween,
-          start: 'left 80%',
-          once: true,
-          onEnter: function () { countUp(num, raw, { delay: mi * 0.1 }); }
-        });
+        if (num) num.textContent = String(raw);
       });
     });
 
     return function () {
+      pinST = null;
       g.set(track, { clearProps: 'transform' });
       if (lenis && !menuOpen) lenis.start();
       panels.forEach(function (panel) {
@@ -2086,15 +2382,10 @@ function initFeatured() {
         scrollTrigger: { trigger: panel, start: 'top 88%', once: true }
       });
 
-      qsa('.metric__value', panel).forEach(function (value, mi) {
+      qsa('.metric__value', panel).forEach(function (value) {
         const num = qs('.metric__num', value);
         const raw = value.getAttribute('data-count');
-        ST.create({
-          trigger: value,
-          start: 'top 88%',
-          once: true,
-          onEnter: function () { countUp(num, raw, { delay: mi * 0.1 }); }
-        });
+        if (num) num.textContent = String(raw);
       });
     });
 
@@ -2334,9 +2625,11 @@ function initSkills() {
 
     if (scan && chipWrap) {
       const width = chipWrap.offsetWidth || 320;
-      g.set(scan, { x: 0, opacity: 1 });
-      tl.to(scan, { x: width, duration: 1.4, ease: 'power2.inOut' }, 0);
-      tl.to(scan, { opacity: 0, duration: 0.2 }, 1.3);
+      g.set(scan, { x: 0, opacity: 0 });
+      tl.set(scan, { opacity: 1 }, 0);
+      tl.to(scan, { x: width, duration: 0.6, ease: 'power2.inOut' }, 0);
+      tl.to(scan, { opacity: 0, duration: 0.15, ease: 'power1.out' }, 0.45);
+      tl.set(scan, { opacity: 0 }, 0.6);
     }
 
     tl.to(chips, { borderColor: TIER_HEX.allow, color: INK, duration: 0.25, stagger: 0.04 }, 0.15);
@@ -2418,6 +2711,7 @@ function isDarkSurface(node) {
 }
 
 function initCursor() {
+  return;
   if (!FINE || REDUCED || !HAS_GSAP) return;
   const wrap = qs('#cursor');
   if (!wrap) return;
