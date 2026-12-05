@@ -3376,3 +3376,21 @@ html, body { background: #000; }
 @media (min-width: 1000px) {
   .hero__scroll { position: absolute; right: var(--gutter); bottom: 22px; margin: 0; padding: 0; width: auto; }
 }
+
+/* Mobile hero: primary CTA full width, Resume + Email side by side */
+@media (max-width: 720px) {
+  .hero__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hero__actions .btn { width: 100%; }
+  .hero__actions .btn--fill { grid-column: 1 / -1; }
+}
+
+/* Numerals: Newsreader light, lining + tabular, for stats and project metrics */
+.stat__value, .metric__value, .stat__num, .metric__num {
+  font-family: "Newsreader", "Instrument Serif", "Times New Roman", serif;
+  font-weight: 300;
+  font-optical-sizing: auto;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -.02em;
+}
+.stat__value { font-size: clamp(40px, 5.4vw, 88px); }
+.metric__value { font-size: clamp(36px, 4.3vw, 68px); }

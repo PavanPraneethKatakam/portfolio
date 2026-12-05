@@ -1444,7 +1444,7 @@ function heroIntro() {
     tl.to(actions, { opacity: 1, y: 0, duration: 0.8, ease: 'expo.out', stagger: 0.1 }, '<');
   }
   if (traceWrap) {
-    tl.to(traceWrap, { clipPath: 'inset(0 0% 0 0)', duration: 1.1, ease: 'power3.inOut' }, '<');
+    tl.to(traceWrap, { clipPath: 'inset(0 0% 0 0)', duration: 0.65, ease: 'power3.out' }, 0);
   }
   if (rails.length) {
     tl.to(rails, { scaleX: 1, duration: 0.8, ease: 'power3.out', stagger: 0.08 }, '<0.3');
@@ -1859,12 +1859,12 @@ function initLoader(done) {
   const tl = g.timeline();
 
   if (ticks.length) {
-    tl.to(ticks, { scaleX: 1, duration: 0.22, stagger: 0.14, ease: 'power2.out' }, 0);
+    tl.to(ticks, { scaleX: 1, duration: 0.15, stagger: 0.07, ease: 'power2.out' }, 0);
   }
   if (counter) {
     tl.to(state, {
       n: 100,
-      duration: 1.0,
+      duration: 0.55,
       ease: 'power2.inOut',
       onUpdate: function () {
         counter.textContent = String(Math.round(state.n)).padStart(3, '0');
@@ -1873,13 +1873,13 @@ function initLoader(done) {
   }
   tl.call(function () {
     if (line) line.textContent = 'verdict:';
-  }, null, 1.05);
+  }, null, 0.58);
   if (verdict) {
-    tl.to(verdict, { opacity: 1, y: 0, duration: 0.25, ease: 'power2.out' }, 1.05);
+    tl.to(verdict, { opacity: 1, y: 0, duration: 0.2, ease: 'power2.out' }, 0.58);
   }
-  tl.to(loader, { clipPath: 'inset(0 0 100% 0)', duration: 0.8, ease: 'power3.inOut' }, 1.3);
-  tl.call(function () { done(); }, null, 1.45);
-  tl.call(complete, null, 2.1);
+  tl.to(loader, { clipPath: 'inset(0 0 100% 0)', duration: 0.5, ease: 'power3.inOut' }, 0.75);
+  tl.call(function () { done(); }, null, 0.8);
+  tl.call(complete, null, 1.25);
 
   window.setTimeout(function () {
     if (loader.style.display !== 'none') {
@@ -2595,7 +2595,7 @@ function initSkills() {
   const rows = qsa('.skrow');
   if (!rows.length) return;
 
-  rows.forEach(function (row) {
+  rows.forEach(function (row, ri) {
     const chips = qsa('.chip--skill', row);
     const dots = qsa('.chip__dot', row);
     const scan = qs('.skrow__scan', row);
@@ -2621,7 +2621,7 @@ function initSkills() {
     g.set(chips, { borderColor: 'rgba(236,232,221,.35)', color: MUTED });
     g.set(dots, { width: 0, opacity: 0 });
 
-    const tl = g.timeline({ scrollTrigger: { trigger: row, start: 'top 80%', once: true } });
+    const tl = g.timeline({ delay: ri * 0.15, scrollTrigger: { trigger: '#skills-list', start: 'top 85%', once: true } });
 
     if (scan && chipWrap) {
       const width = chipWrap.offsetWidth || 320;
