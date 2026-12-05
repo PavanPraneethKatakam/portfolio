@@ -3412,3 +3412,12 @@ html, body { background: #000; }
 .menu__mark { display: inline-flex; align-items: center; gap: 12px; font-family: var(--font-display); font-size: 22px; }
 @media (max-width: 380px) { .site-header__mark-text, .menu__mark { font-size: 19px; } }
 @media (prefers-reduced-motion: reduce) { .mark-gate i { transition: none; transform: none !important; } }
+
+/* ---- Real screenshots inside the trace sheets ---- */
+.sheet__shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 28px; align-items: start; }
+.sheet__shot { margin: 0; }
+.sheet__shot img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; object-position: top; border: 1px solid rgba(236,232,221,.16); background: #111; }
+.sheet__shot-cap { margin-top: 10px; color: var(--muted); font-family: var(--font-mono); font-size: 11px; line-height: 1.5; letter-spacing: .02em; }
+.sheet__shot:only-child { max-width: 720px; }
+.sheet__shot img { max-height: none; }
+.sheet__shot-link { display: block; cursor: zoom-in; } .sheet__shot-link:focus-visible { outline: 2px solid var(--focus, #FFD166); outline-offset: 3px; }

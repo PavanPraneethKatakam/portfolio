@@ -87,6 +87,22 @@ const CONTENT = {
           "label": "Interactive talk",
           "url": "https://github.com/PavanPraneethKatakam/mcp-gateway-presentation"
         }
+      ],
+      "shots": [
+        {
+          "src": "shots/mcp-blocked-call.webp",
+          "w": 1120,
+          "h": 1440,
+          "alt": "MCP Gateway security console: a send_email call from research-agent blocked at risk 0.97, with all six signal scores shown",
+          "caption": "The gateway's own console: a blocked call, with every analyzer's score and how the final 0.97 was computed."
+        },
+        {
+          "src": "shots/mcp-risk-by-call.webp",
+          "w": 1400,
+          "h": 445,
+          "alt": "Risk-by-call bar chart and decision mix from the gateway console after running the seven attack scenarios",
+          "caption": "Risk per call across the seven built-in attack scenarios (7/7 behaved as expected)."
+        }
       ]
     },
     {
@@ -133,6 +149,22 @@ const CONTENT = {
           "label": "GitHub",
           "url": "https://github.com/fleckjr/-uswtdb-wind-turbine-capacity-analysis"
         }
+      ],
+      "shots": [
+        {
+          "src": "shots/uswtdb-dashboard.webp",
+          "w": 1139,
+          "h": 1060,
+          "alt": "USWTDB Streamlit dashboard: database totals (75,727 turbines, 1,967 projects) and the selected Random Forest model metrics",
+          "caption": "Dashboard: every number is read live from MySQL."
+        },
+        {
+          "src": "shots/uswtdb-models.webp",
+          "w": 1139,
+          "h": 1000,
+          "alt": "Model performance page comparing Random Forest, Gradient Boosting, Decision Tree, Linear Regression and a mean baseline",
+          "caption": "Model comparison, chosen by cross-validated R² on project-grouped folds; the test set was not used for selection."
+        }
       ]
     },
     {
@@ -173,6 +205,15 @@ const CONTENT = {
         {
           "label": "Live demo",
           "url": "https://huggingface.co/spaces/pavanpraneeth/isic-segmentation"
+        }
+      ],
+      "shots": [
+        {
+          "src": "shots/dermascan-predictions.webp",
+          "w": 1400,
+          "h": 973,
+          "alt": "Three ISIC 2018 test images with ground-truth masks, U-Net predicted masks and predicted-edge overlays",
+          "caption": "Held-out ISIC 2018 test images: ground truth, U-Net prediction, and the predicted edge drawn on the lesion."
         }
       ]
     },
@@ -756,6 +797,31 @@ function buildPanel(p, i) {
     list.appendChild(li);
   });
   sheet.appendChild(list);
+
+  if ((p.shots || []).length) {
+    const shots = el('div', 'sheet__shots');
+    p.shots.forEach(function (s) {
+      const fig = el('figure', 'sheet__shot');
+      const img = document.createElement('img');
+      img.src = s.src;
+      img.alt = s.alt;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      if (s.w) img.width = s.w;
+      if (s.h) img.height = s.h;
+      const zoom = document.createElement('a');
+      zoom.className = 'sheet__shot-link';
+      zoom.href = s.src;
+      zoom.target = '_blank';
+      zoom.rel = 'noopener';
+      zoom.setAttribute('aria-label', 'Open full-size image: ' + s.alt);
+      zoom.appendChild(img);
+      fig.appendChild(zoom);
+      if (s.caption) fig.appendChild(el('figcaption', 'sheet__shot-cap', s.caption));
+      shots.appendChild(fig);
+    });
+    sheet.appendChild(shots);
+  }
 
   if ((p.links || []).length) {
     const sheetLinks = el('div', 'sheet__links');
