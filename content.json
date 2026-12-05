@@ -1,0 +1,257 @@
+{
+  "person": {
+    "name": "Pavan Praneeth Katakam",
+    "role": "ML & AI Systems Engineer",
+    "tagline": "I build AI systems that are measured, guarded and shipped — from attention models to security gateways for AI agents.",
+    "status": "MS Computer Science @ Purdue University Northwest · graduating May 2027 · open to internships & full-time roles",
+    "location": "Hammond, IN · United States",
+    "email": "praneethkataka@gmail.com",
+    "github": "https://github.com/PavanPraneethKatakam",
+    "linkedin": "https://www.linkedin.com/in/pavan-praneeth-katakam/",
+    "huggingface": "https://huggingface.co/pavanpraneeth"
+  },
+  "about": [
+    "I'm a graduate student at Purdue University Northwest working across the ML stack: model architecture, training, retrieval pipelines, evaluation and deployment.",
+    "Lately my focus is the security of AI agents — making sure that when an LLM calls a tool, something checks the call before it runs. I care about numbers I can defend: pre-registered gates, held-out test sets, and test suites that pass on a fresh clone."
+  ],
+  "stats": [
+    { "value": "1,111", "label": "tests passing in the MCP gateway" },
+    { "value": "0.990", "label": "attack recall, 1.2% benign FPR" },
+    { "value": "75,727", "label": "wind turbines in a 3NF MySQL + ML system" },
+    { "value": "0.930", "label": "Dice on ISIC 2018 lesion segmentation" }
+  ],
+  "projects": [
+    {
+      "id": "mcp-gateway",
+      "featured": true,
+      "title": "Adaptive MCP Security Gateway",
+      "kicker": "AI agent security",
+      "period": "Sep – Nov 2026",
+      "summary": "A policy enforcement point that sits between AI agents and their tools. Every MCP tool call passes through six parallel, fail-closed analyzers before it is allowed, logged, sent for human approval or blocked.",
+      "highlights": [
+        "Six analyzers — tool risk, permission scope, DLP + redaction, prompt injection, behavioral anomaly, external risk — combined into a composite score with policy floors and four decision tiers.",
+        "Learned prompt-injection cascade (DistilBERT + BGE-small guard + embedding probe + NLI) behind a 7-step Unicode/obfuscation canonicalizer; the 14th candidate was the first to pass a pre-registered promotion gate.",
+        "200-tree Isolation Forest over 28 behavioral features: 0.990 precision, 0.943 recall, 87% of attacks caught at or before the first harmful call.",
+        "HMAC + Fernet-encrypted human approvals with two-person sign-off for high-risk tools, and a SHA-256 hash-chained, tamper-evident audit log.",
+        "Across 1,000 end-to-end traces: attack recall 0.79 → 0.990, injection recall 0.000 → 1.000, benign FPR 1.2%, 14.5 ms mean latency per call."
+      ],
+      "metrics": [
+        { "value": "0.990", "label": "attack recall" },
+        { "value": "1.2%", "label": "benign FPR" },
+        { "value": "14.5 ms", "label": "latency / call" },
+        { "value": "1,111", "label": "tests passing" }
+      ],
+      "stack": ["Python", "FastAPI", "LangGraph", "DistilBERT", "scikit-learn", "Redis", "SQLite", "OpenTelemetry", "Docker", "Keycloak/OIDC", "Azure"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/mcp-security-gateway" },
+        { "label": "Interactive talk", "url": "https://github.com/PavanPraneethKatakam/mcp-gateway-presentation" }
+      ]
+    },
+    {
+      "id": "uswtdb",
+      "featured": true,
+      "title": "USWTDB Wind Turbine Capacity Database & ML",
+      "kicker": "Database systems + ML",
+      "period": "Nov 2026",
+      "summary": "A normalized MySQL database and ML pipeline over every U.S. wind turbine in the USWTDB — 75,727 turbines across 1,967 derived projects — with an analytics dashboard on top.",
+      "highlights": [
+        "3NF schema: 16 tables, 6 views, 18 foreign keys, 29 CHECK constraints, 28 indexes, loaded by an idempotent SQL-first ETL.",
+        "Eight live analytical queries using CTEs, RANK(), LAG(), ROW_NUMBER() quartiles and an in-SQL Pearson correlation.",
+        "EXPLAIN ANALYZE index study — and the decision to reject a candidate index after measuring its write overhead.",
+        "Random Forest trained with project-level GroupShuffleSplit + 5-fold GroupKFold: test R² 0.949, MAE 80.9 kW, 93% of predictions within ±250 kW.",
+        "272 checks across five test suites, plus a verified mysqldump restore."
+      ],
+      "metrics": [
+        { "value": "0.949", "label": "test R²" },
+        { "value": "75,727", "label": "turbines" },
+        { "value": "272", "label": "checks passing" }
+      ],
+      "stack": ["MySQL 8", "Python", "SQLAlchemy", "pandas", "scikit-learn", "Plotly", "Streamlit", "Docker", "GitHub Actions"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/fleckjr/-uswtdb-wind-turbine-capacity-analysis" }
+      ]
+    },
+    {
+      "id": "dermascan",
+      "featured": true,
+      "title": "DermaScan AI",
+      "kicker": "Medical image segmentation",
+      "period": "Mar – May 2026",
+      "summary": "A custom 4-stage PyTorch U-Net for skin-lesion segmentation on ISIC 2018, deployed as an app that turns a mask into ABCDE melanoma indicators.",
+      "highlights": [
+        "U-Net vs a no-skip baseline CNN, mixed-precision training, Albumentations elastic augmentation, 50/50 BCE + Dice loss.",
+        "Dice 0.930 ± 0.062 and IoU 0.874 on 568 ISIC 2018 image pairs (397 / 85 / 86 split), vs 0.921 Dice for the baseline.",
+        "Streamlit + Gradio apps with ABCDE metrics, lesion geometry, Grad-CAM heatmaps, longitudinal tracking and PDF reports."
+      ],
+      "metrics": [
+        { "value": "0.930", "label": "Dice" },
+        { "value": "0.874", "label": "IoU" }
+      ],
+      "stack": ["PyTorch", "Albumentations", "Grad-CAM", "Streamlit", "Gradio", "Hugging Face Spaces"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/DermaScan" },
+        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/isic-segmentation" }
+      ]
+    },
+    {
+      "id": "agent-orchestrator",
+      "featured": true,
+      "title": "Agent Orchestrator",
+      "kicker": "Multi-agent coding runtime",
+      "period": "Oct 2026",
+      "summary": "A supervisor–worker runtime where one model plans, escalates and audits while concurrent LLM workers write code in isolated git worktrees.",
+      "highlights": [
+        "DAG dependency scheduling with file-overlap exclusion, so parallel workers never edit the same files.",
+        "Evidence-gated finish: a task only completes with passing tests and a real git commit; failed integration merges auto-revert.",
+        "Docker sandbox with no network and all capabilities dropped, secret scrubbing, budget tracking and crash-resume.",
+        "Offline test suite of ~470 tests, including 96 security/sandbox tests."
+      ],
+      "metrics": [
+        { "value": "~470", "label": "tests" },
+        { "value": "96", "label": "sandbox tests" }
+      ],
+      "stack": ["Python", "Pydantic", "FastAPI", "SQLite", "Git worktrees", "Docker"],
+      "links": []
+    },
+    {
+      "id": "captioniq",
+      "title": "CaptionIQ",
+      "kicker": "Attention-based image captioning",
+      "period": "Mar – Apr 2026",
+      "summary": "A CNN-LSTM captioner that looks at where it is describing: Bahdanau attention over 7×7 spatial VGG16/VGG19 feature maps, beam search, and BLIP-teacher re-ranking on Flickr8k.",
+      "highlights": [
+        "Spatial (49 × 512) block5 features instead of a single flat vector, so each word attends to image regions.",
+        "Streamlit app with 7×7 attention heatmaps per word, word clouds and side-by-side model comparison."
+      ],
+      "stack": ["TensorFlow", "Keras", "VGG16/VGG19", "LSTM", "BLIP", "Streamlit"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/CaptionIQ" },
+        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/CaptionIQ" }
+      ]
+    },
+    {
+      "id": "medical-rag",
+      "title": "Multi-Agent Disease Progression Modeling",
+      "kicker": "RAG + causal graphs",
+      "period": "Dec 2025",
+      "summary": "Three cooperating agents — knowledge synthesis, causal discovery and decision making — model probabilistic disease progression over synthetic patient histories, with PDF RAG and clinician-editable DAGs.",
+      "highlights": [
+        "5,000 synthetic MIMIC-like patients; Sentence-Transformers retrieval + FLAN-T5, with a local Ollama adapter.",
+        "68.5% top-3 accuracy vs a 52.8% Markov baseline on the synthetic benchmark; ablations show the contribution of RAG and the LLM."
+      ],
+      "stack": ["Python", "FastAPI", "Sentence-Transformers", "FLAN-T5", "Ollama", "Mermaid.js", "Docker"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/medical-diagnosis-ai" },
+        { "label": "Live demo", "url": "https://huggingface.co/spaces/pavanpraneeth/medical-diagnosis-ai" }
+      ]
+    },
+    {
+      "id": "jarvis",
+      "title": "JARVIS for Android",
+      "kicker": "Voice assistant + device relay",
+      "period": "Nov 2026",
+      "summary": "An offline wake-word voice assistant for Android that can drive a second phone, a Mac and a TV over an encrypted LAN relay — with guardrails that refuse destructive actions.",
+      "highlights": [
+        "Three-layer safety guardrails blocking factory reset, wipes and bulk deletion at the request, tool-argument and live-screen levels.",
+        "HMAC-SHA256 + AES-256-GCM encrypted RPC discovered over mDNS; macOS companion for lock, volume, apps, Shortcuts and notification mirroring."
+      ],
+      "stack": ["Kotlin", "Vosk", "LLM tool-calling", "AccessibilityService", "mDNS", "AES-GCM", "Swift"],
+      "links": []
+    },
+    {
+      "id": "diwali",
+      "title": "Event Ticketing & QR Gate",
+      "kicker": "Full-stack, edge",
+      "period": "Oct – Nov 2026",
+      "summary": "Replaced a spreadsheet-based workflow for a university Diwali event with a ticketing system: emailed QR tickets, live camera check-in at the gate, and a generated stage backdrop video.",
+      "highlights": [
+        "Next.js + React 19 on Cloudflare Workers with D1 and Drizzle; atomic, concurrency-safe admission tested with 10 simultaneous scans.",
+        "Group passes, CSV import with de-duplication, staff roles, and 76 passing unit, workflow and Worker-runtime tests.",
+        "Programmatic 300 DPI ticket generator and a one-hour 1080p generative fireworks-and-diyas video rendered with NumPy + FFmpeg."
+      ],
+      "stack": ["Next.js", "React", "TypeScript", "Cloudflare Workers", "D1", "Drizzle", "Python", "FFmpeg"],
+      "links": []
+    },
+    {
+      "id": "hri",
+      "title": "Covering Up or Owning Up",
+      "kicker": "Human–robot interaction research",
+      "period": "Oct – Nov 2026",
+      "summary": "An online 3 × 3 mixed-design experiment on whether a hospital UV-C robot that conceals, admits or explains its mistakes keeps people's trust.",
+      "highlights": [
+        "Built in psiTurk with an animated Canvas scenario and synthesized speech; deployed on Render with PostgreSQL.",
+        "Automated multi-persona test bots, MDMT and Godspeed trust scales, and an APA-7 PDF pipeline for the write-up."
+      ],
+      "stack": ["psiTurk", "JavaScript", "Canvas", "Python", "PostgreSQL", "Docker", "Render"],
+      "links": []
+    },
+    {
+      "id": "omnirna",
+      "title": "OmniRNA Multi-Task Benchmark",
+      "kicker": "Bioinformatics",
+      "period": "May – Aug 2026",
+      "summary": "A seven-task RNA benchmark suite — family classification, secondary and tertiary structure, phylogeny, fitness and m6A — built on LightGBM, ViennaRNA folding energetics and Smith-Waterman alignment.",
+      "highlights": [
+        "Feature pipelines from RNA folding (minimum free energy, base-pair probabilities) and sequence alignment over 47,163 test rows."
+      ],
+      "stack": ["Python", "LightGBM", "ViennaRNA", "Biopython"],
+      "links": []
+    },
+    {
+      "id": "graphs",
+      "title": "US Highway Graph Algorithms",
+      "kicker": "Algorithms",
+      "period": "Apr – May 2026",
+      "summary": "BFS, DFS, Prim, Kruskal, Bellman-Ford and Dijkstra over 38 US cities, with a weather-risk and elevation-adjusted fuel model and a six-tab profiling dashboard.",
+      "highlights": [],
+      "stack": ["Python", "Streamlit", "Plotly", "psutil"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/PavanPraneethKatakam/algo-pro-3" }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI-ML Virtual Intern",
+      "org": "Google for Developers – India Edu Program",
+      "period": "Apr 2024 – May 2024",
+      "location": "India",
+      "points": [
+        "Structured training in supervised learning workflows, feature engineering and evaluation metrics.",
+        "Implemented predictive models with Python ML libraries across the full lifecycle: preprocessing, training, testing and interpretation."
+      ]
+    },
+    {
+      "role": "Web Development Intern",
+      "org": "Bharat Intern",
+      "period": "Mar 2023 – Apr 2023",
+      "location": "India",
+      "points": [
+        "Built responsive components in HTML, CSS and JavaScript and worked with REST APIs and JSON data.",
+        "Collaborated remotely on structured development tasks with version-control workflows."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Purdue University Northwest",
+      "place": "Hammond, IN",
+      "degree": "Master of Science in Computer Science",
+      "period": "Aug 2025 – May 2027",
+      "gpa": "3.67 / 4.00"
+    },
+    {
+      "school": "Bharath Institute of Technology and Research",
+      "place": "Chennai, India",
+      "degree": "Bachelor of Technology in Computer Science",
+      "period": "Jun 2021 – Jun 2025",
+      "gpa": "3.47 / 4.00"
+    }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "Kotlin", "Java", "C++", "SQL", "Go", "Bash"] },
+    { "group": "ML & AI", "items": ["PyTorch", "TensorFlow/Keras", "scikit-learn", "Transformers", "LangGraph", "RAG", "LightGBM"] },
+    { "group": "Backend & Data", "items": ["FastAPI", "Node.js", "MySQL", "PostgreSQL", "SQLite", "Redis", "SQLAlchemy", "pandas"] },
+    { "group": "Infra & Deploy", "items": ["Docker", "GitHub Actions", "Cloudflare Workers", "Azure", "Render", "Hugging Face Spaces", "Streamlit"] }
+  ]
+}
