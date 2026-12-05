@@ -266,11 +266,11 @@ const qs = (sel, root) => (root || doc).querySelector(sel);
 const qsa = (sel, root) => Array.prototype.slice.call((root || doc).querySelectorAll(sel));
 
 const TIERS = ['allow', 'log', 'approve', 'block'];
-const TIER_HEX = { allow: '#1F6B46', log: '#8A6100', approve: '#2B4BA0', block: '#C0301B' };
+const TIER_HEX = { allow: '#5FD39A', log: '#E5B64C', approve: '#86A6FF', block: '#FF7A63' };
 const TIER_HEX_D = { allow: '#5FD39A', log: '#E5B64C', approve: '#86A6FF', block: '#FF7A63' };
-const INK = '#15140F';
-const PAPER = '#F3F0E7';
-const MUTED = '#55524A';
+const INK = '#ECE8DD';
+const PAPER = '#000000';
+const MUTED = '#9D988C';
 
 const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const FINE = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -2327,7 +2327,7 @@ function initSkills() {
       return;
     }
 
-    g.set(chips, { borderColor: 'rgba(21,20,15,.4)', color: MUTED });
+    g.set(chips, { borderColor: 'rgba(236,232,221,.35)', color: MUTED });
     g.set(dots, { width: 0, opacity: 0 });
 
     const tl = g.timeline({ scrollTrigger: { trigger: row, start: 'top 80%', once: true } });
@@ -2414,7 +2414,7 @@ function initBackToTop() {
    ============================================================ */
 
 function isDarkSurface(node) {
-  return !!(node && node.closest && node.closest('.on-ink') && !node.closest('.sheet'));
+  return false; /* AMOLED theme: every surface is dark, cursor always uses INK */
 }
 
 function initCursor() {
@@ -2458,7 +2458,7 @@ function initCursor() {
       height: 36,
       scale: 1,
       borderColor: dark ? PAPER : INK,
-      backgroundColor: 'rgba(21,20,15,0)',
+      backgroundColor: 'rgba(236,232,221,0)',
       duration: 0.35,
       ease: 'expo.out',
       overwrite: true
@@ -2486,7 +2486,7 @@ function initCursor() {
         height: 28,
         scale: 1,
         borderColor: col,
-        backgroundColor: 'rgba(21,20,15,0)',
+        backgroundColor: 'rgba(236,232,221,0)',
         duration: 0.35,
         ease: 'expo.out',
         overwrite: true
@@ -2505,7 +2505,7 @@ function initCursor() {
       height: 36,
       scale: 1.6,
       borderColor: col,
-      backgroundColor: 'rgba(21,20,15,0.06)',
+      backgroundColor: 'rgba(236,232,221,0.08)',
       duration: 0.35,
       ease: 'expo.out',
       overwrite: true

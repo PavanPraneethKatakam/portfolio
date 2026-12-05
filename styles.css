@@ -1558,7 +1558,7 @@ button:focus-visible .roll-b {
 
 .chip--skill {
   padding: 6px 12px;
-  border: 1px solid rgba(21, 20, 15, .4);
+  border: 1px solid rgba(236, 232, 221, .35);
   color: var(--muted);
   font-family: var(--font-body);
   font-size: 15px;
@@ -3282,3 +3282,35 @@ html:not(.has-pin) .panel__index { display: none; }
   .roll-a, .roll-b { transform: none !important; }
   .roll-b { display: none; }
 }
+
+/* =====================================================================
+   AMOLED theme — true-black canvas, off-white ink (#ECE8DD, not #FFF,
+   to avoid OLED smear/halation), tier colours use the bright variants.
+   Overrides the paper tokens above; everything else inherits.
+   ===================================================================== */
+:root {
+  --paper: #000000;
+  --paper-2: #0D0D0D;
+  --ink: #ECE8DD;
+  --ink-2: #0A0A0A;
+  --muted: #9D988C;
+  --rule: rgba(236, 232, 221, .14);
+  --rule-strong: rgba(236, 232, 221, .85);
+  --allow: #5FD39A;
+  --log: #E5B64C;
+  --approve: #86A6FF;
+  --block: #FF7A63;
+  --on-ink: #ECE8DD;
+  --on-ink-muted: #A8A396;
+  --rule-dark: rgba(236, 232, 221, .16);
+  --focus: #FFD166;
+  color-scheme: dark;
+}
+html, body { background: #000; }
+.on-ink, .loader, .site-footer, .menu { background: #000; color: var(--on-ink); }
+/* featured cards and the trace sheet lift just off true black */
+.panel { background: var(--ink-2); }
+.sheet { --focus: #FFD166; background: #0B0B0B; color: var(--ink); border-top-color: var(--rule); }
+.site-header { background: rgba(0, 0, 0, .86); }
+.panel__index { -webkit-text-stroke: 1px rgba(236, 232, 221, .22); }
+.btn--fill { color: #000; }
