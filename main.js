@@ -90,18 +90,18 @@ const CONTENT = {
       ],
       "shots": [
         {
-          "src": "shots/mcp-blocked-call.webp",
-          "w": 1120,
-          "h": 1440,
-          "alt": "MCP Gateway security console: a send_email call from research-agent blocked at risk 0.97, with all six signal scores shown",
-          "caption": "The gateway's own console: a blocked call, with every analyzer's score and how the final 0.97 was computed."
-        },
-        {
           "src": "shots/mcp-risk-by-call.webp",
           "w": 1400,
           "h": 445,
           "alt": "Risk-by-call bar chart and decision mix from the gateway console after running the seven attack scenarios",
           "caption": "Risk per call across the seven built-in attack scenarios (7/7 behaved as expected)."
+        },
+        {
+          "src": "shots/mcp-blocked-call.webp",
+          "w": 1120,
+          "h": 1440,
+          "alt": "MCP Gateway security console: a send_email call from research-agent blocked at risk 0.97, with all six signal scores shown",
+          "caption": "The gateway's own console: a blocked call, with every analyzer's score and how the final 0.97 was computed."
         }
       ]
     },
@@ -248,7 +248,23 @@ const CONTENT = {
         "Git worktrees",
         "Docker"
       ],
-      "links": []
+      "links": [],
+      "shots": [
+        {
+          "src": "shots/orch-tests.webp",
+          "w": 2084,
+          "h": 1012,
+          "alt": "Terminal output: the 96 sandbox and security tests pass, then the full offline suite reports 467 passed, 2 deselected",
+          "caption": "The offline suite on a fresh copy: 96 sandbox/security tests, 467 in total (every 7th sandbox line shown)."
+        },
+        {
+          "src": "shots/orch-arch.webp",
+          "w": 1228,
+          "h": 2044,
+          "alt": "Architecture diagram from the README: planner, scheduler, worker, gitops, validation, reviewer and supervisor stages with store, llm, usage and sandbox modules",
+          "caption": "Architecture, from the README. Models plan and review; tests, lint, build and git state decide whether a task is done."
+        }
+      ]
     },
     {
       "id": "captioniq",
@@ -801,7 +817,8 @@ function buildPanel(p, i) {
   if ((p.shots || []).length) {
     const shots = el('div', 'sheet__shots');
     p.shots.forEach(function (s) {
-      const fig = el('figure', 'sheet__shot');
+      const ratio = s.w && s.h ? s.w / s.h : 1;
+      const fig = el('figure', 'sheet__shot' + (ratio >= 1.8 ? ' sheet__shot--wide' : ratio < 0.85 ? ' sheet__shot--tall' : ''));
       const img = document.createElement('img');
       img.src = s.src;
       img.alt = s.alt;
@@ -821,6 +838,22 @@ function buildPanel(p, i) {
       shots.appendChild(fig);
     });
     sheet.appendChild(shots);
+
+    const jump = el('button', 'sheet__jump', 'Screenshots ↓');
+    jump.type = 'button';
+    jump.addEventListener('click', function () {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (sheet.scrollHeight > sheet.clientHeight + 4) {
+        /* pinned desktop: the sheet is its own scroller; never move the page (that would slide the panels) */
+        sheet.scrollTo({ top: shots.offsetTop - 16, behavior: reduce ? 'auto' : 'smooth' });
+      } else {
+        const y = shots.getBoundingClientRect().top + window.scrollY - 90;
+        if (lenis && !reduce) lenis.scrollTo(y, { duration: 0.8 }); else window.scrollTo(0, y);
+      }
+      const first = shots.querySelector('a');
+      if (first) first.focus({ preventScroll: true });
+    });
+    sheetTop.insertBefore(jump, closeBtn);
   }
 
   if ((p.links || []).length) {

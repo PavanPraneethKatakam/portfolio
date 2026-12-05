@@ -3414,10 +3414,22 @@ html, body { background: #000; }
 @media (prefers-reduced-motion: reduce) { .mark-gate i { transition: none; transform: none !important; } }
 
 /* ---- Real screenshots inside the trace sheets ---- */
-.sheet__shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 28px; align-items: start; }
-.sheet__shot { margin: 0; }
-.sheet__shot img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; object-position: top; border: 1px solid rgba(236,232,221,.16); background: #111; }
+.sheet__shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; margin-top: 28px; align-items: start; scroll-margin-top: 16px; }
+.sheet__shot { margin: 0; min-width: 0; }
+.sheet__shot img { display: block; width: 100%; height: auto; border: 1px solid rgba(236,232,221,.16); background: #111; }
 .sheet__shot-cap { margin-top: 10px; color: var(--muted); font-family: var(--font-mono); font-size: 11px; line-height: 1.5; letter-spacing: .02em; }
-.sheet__shot:only-child { max-width: 720px; }
-.sheet__shot img { max-height: none; }
-.sheet__shot-link { display: block; cursor: zoom-in; } .sheet__shot-link:focus-visible { outline: 2px solid var(--focus, #FFD166); outline-offset: 3px; }
+.sheet__shot-link { display: block; cursor: zoom-in; }
+.sheet__shot-link:focus-visible { outline: 2px solid var(--focus, #FFD166); outline-offset: 3px; }
+/* wide shots take a full row; tall shots sit beside their caption instead of leaving a hole */
+.sheet__shot--wide { grid-column: 1 / -1; }
+.sheet__shot--tall { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 20px; align-items: end; }
+.sheet__shot--tall .sheet__shot-cap { margin-top: 0; max-width: 34ch; }
+.sheet__shot:only-child:not(.sheet__shot--tall) { grid-column: 1 / -1; max-width: 720px; }
+.sheet__jump { color: var(--muted); font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; background: none; border: 0; border-bottom: 1px solid currentColor; padding: 2px 0; cursor: pointer; margin-left: auto; margin-right: 18px; }
+.sheet__jump:hover, .sheet__jump:focus-visible { color: var(--ink); }
+html.has-pin .sheet__item { padding-top: 12px; padding-bottom: 12px; }
+@media (max-width: 720px) {
+  .sheet__shots { grid-template-columns: minmax(0, 1fr); }
+  .sheet__shot--tall { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .sheet__jump { margin-right: 12px; }
+}
