@@ -2,7 +2,7 @@ const CONTENT = {
   "person": {
     "name": "Pavan Praneeth Katakam",
     "role": "ML & AI Systems Engineer",
-    "tagline": "I build AI systems that are measured, guarded and shipped — from attention models to security gateways for AI agents.",
+    "tagline": "I build AI systems and test them properly, from image-captioning models to a security gateway for AI agents.",
     "status": "MS Computer Science @ Purdue University Northwest · graduating May 2027 · open to internships & full-time roles",
     "location": "Hammond, IN · United States",
     "email": "praneethkataka@gmail.com",
@@ -12,7 +12,7 @@ const CONTENT = {
   },
   "about": [
     "I'm a graduate student at Purdue University Northwest working across the ML stack: model architecture, training, retrieval pipelines, evaluation and deployment.",
-    "Lately my focus is the security of AI agents — making sure that when an LLM calls a tool, something checks the call before it runs. I care about numbers I can defend: pre-registered gates, held-out test sets, and test suites that pass on a fresh clone."
+    "Lately I've been working on the security of AI agents: when an LLM calls a tool, something should check that call before it runs. I care about numbers I can defend: pre-registered gates, held-out test sets, and test suites that pass on a fresh clone."
   ],
   "stats": [
     {
@@ -41,7 +41,7 @@ const CONTENT = {
       "period": "Sep – Nov 2026",
       "summary": "A policy enforcement point that sits between AI agents and their tools. Every MCP tool call passes through six parallel, fail-closed analyzers before it is allowed, logged, sent for human approval or blocked.",
       "highlights": [
-        "Six analyzers — tool risk, permission scope, DLP + redaction, prompt injection, behavioral anomaly, external risk — combined into a composite score with policy floors and four decision tiers.",
+        "Six analyzers (tool risk, permission scope, DLP + redaction, prompt injection, behavioral anomaly, external risk) feed one composite score, with policy floors and four decision tiers.",
         "Learned prompt-injection cascade (DistilBERT + BGE-small guard + embedding probe + NLI) behind a 7-step Unicode/obfuscation canonicalizer; the 14th candidate was the first to pass a pre-registered promotion gate.",
         "200-tree Isolation Forest over 28 behavioral features: 0.990 precision, 0.943 recall, 87% of attacks caught at or before the first harmful call.",
         "HMAC + Fernet-encrypted human approvals with two-person sign-off for high-risk tools, and a SHA-256 hash-chained, tamper-evident audit log.",
@@ -95,11 +95,11 @@ const CONTENT = {
       "title": "USWTDB Wind Turbine Capacity Database & ML",
       "kicker": "Database systems + ML",
       "period": "Nov 2026",
-      "summary": "A normalized MySQL database and ML pipeline over every U.S. wind turbine in the USWTDB — 75,727 turbines across 1,967 derived projects — with an analytics dashboard on top.",
+      "summary": "A normalized MySQL database and ML pipeline over every U.S. wind turbine in the USWTDB: 75,727 turbines across 1,967 derived projects, with an analytics dashboard on top.",
       "highlights": [
         "3NF schema: 16 tables, 6 views, 18 foreign keys, 29 CHECK constraints, 28 indexes, loaded by an idempotent SQL-first ETL.",
         "Eight live analytical queries using CTEs, RANK(), LAG(), ROW_NUMBER() quartiles and an in-SQL Pearson correlation.",
-        "EXPLAIN ANALYZE index study — and the decision to reject a candidate index after measuring its write overhead.",
+        "An EXPLAIN ANALYZE index study, which ended with rejecting a candidate index once its write overhead was measured.",
         "Random Forest trained with project-level GroupShuffleSplit + 5-fold GroupKFold: test R² 0.949, MAE 80.9 kW, 93% of predictions within ±250 kW.",
         "272 checks across five test suites, plus a verified mysqldump restore."
       ],
@@ -243,7 +243,7 @@ const CONTENT = {
       "title": "Multi-Agent Disease Progression Modeling",
       "kicker": "RAG + causal graphs",
       "period": "Dec 2025",
-      "summary": "Three cooperating agents — knowledge synthesis, causal discovery and decision making — model probabilistic disease progression over synthetic patient histories, with PDF RAG and clinician-editable DAGs.",
+      "summary": "Three cooperating agents for knowledge synthesis, causal discovery and decision making model probabilistic disease progression over synthetic patient histories. Includes PDF RAG and DAGs a clinician can edit.",
       "highlights": [
         "5,000 synthetic MIMIC-like patients; Sentence-Transformers retrieval + FLAN-T5, with a local Ollama adapter.",
         "68.5% top-3 accuracy vs a 52.8% Markov baseline on the synthetic benchmark; ablations show the contribution of RAG and the LLM."
@@ -273,7 +273,7 @@ const CONTENT = {
       "title": "JARVIS for Android",
       "kicker": "Voice assistant + device relay",
       "period": "Nov 2026",
-      "summary": "An offline wake-word voice assistant for Android that can drive a second phone, a Mac and a TV over an encrypted LAN relay — with guardrails that refuse destructive actions.",
+      "summary": "An offline wake-word voice assistant for Android that can drive a second phone, a Mac and a TV over an encrypted LAN relay. Guardrails refuse destructive actions like factory resets.",
       "highlights": [
         "Three-layer safety guardrails blocking factory reset, wipes and bulk deletion at the request, tool-argument and live-screen levels.",
         "HMAC-SHA256 + AES-256-GCM encrypted RPC discovered over mDNS; macOS companion for lock, volume, apps, Shortcuts and notification mirroring."
@@ -338,7 +338,7 @@ const CONTENT = {
       "title": "OmniRNA Multi-Task Benchmark",
       "kicker": "Bioinformatics",
       "period": "May – Aug 2026",
-      "summary": "A seven-task RNA benchmark suite — family classification, secondary and tertiary structure, phylogeny, fitness and m6A — built on LightGBM, ViennaRNA folding energetics and Smith-Waterman alignment.",
+      "summary": "A seven-task RNA benchmark suite covering family classification, secondary and tertiary structure, phylogeny, fitness and m6A. Built on LightGBM, ViennaRNA folding energetics and Smith-Waterman alignment.",
       "highlights": [
         "Feature pipelines from RNA folding (minimum free energy, base-pair probabilities) and sequence alignment over 47,163 test rows."
       ],
@@ -1226,7 +1226,7 @@ function initHeader() {
         if (y > 120 && down && !hidden && !focusInside && !menuOpen) {
           hidden = true;
           header.style.pointerEvents = 'none';
-          g.to(header, { yPercent: -110, duration: 0.4, ease: 'power3.inOut', overwrite: true });
+          g.to(header, { yPercent: -115, duration: 0.4, ease: 'power3.inOut', overwrite: true });
         } else if ((!down || y <= 120) && hidden) {
           hidden = false;
           header.style.pointerEvents = 'auto';

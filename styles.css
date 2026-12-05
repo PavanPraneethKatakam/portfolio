@@ -3394,3 +3394,21 @@ html, body { background: #000; }
 }
 .stat__value { font-size: clamp(40px, 5.4vw, 88px); }
 .metric__value { font-size: clamp(36px, 4.3vw, 68px); }
+
+/* ---- Header mark: the four decision tiers as a 2x2 gate + full name ---- */
+.mark-gate { display: inline-grid; grid-template-columns: repeat(2, 7px); gap: 2px; flex: 0 0 auto; }
+.mark-gate i { display: block; width: 7px; height: 7px; transition: transform .35s cubic-bezier(.65,0,.35,1); }
+.mark-gate i:nth-child(1) { background: var(--allow); }
+.mark-gate i:nth-child(2) { background: var(--log); }
+.mark-gate i:nth-child(3) { background: var(--approve); }
+.mark-gate i:nth-child(4) { background: var(--block); }
+/* hover: tiles swap clockwise, like a decision being routed */
+.site-header__mark:hover .mark-gate i:nth-child(1), .site-header__mark:focus-visible .mark-gate i:nth-child(1) { transform: translateX(9px); }
+.site-header__mark:hover .mark-gate i:nth-child(2), .site-header__mark:focus-visible .mark-gate i:nth-child(2) { transform: translateY(9px); }
+.site-header__mark:hover .mark-gate i:nth-child(4), .site-header__mark:focus-visible .mark-gate i:nth-child(4) { transform: translateX(-9px); }
+.site-header__mark:hover .mark-gate i:nth-child(3), .site-header__mark:focus-visible .mark-gate i:nth-child(3) { transform: translateY(-9px); }
+.site-header__mark { gap: 12px; }
+.site-header__mark-text { font-size: 22px; letter-spacing: 0; white-space: nowrap; }
+.menu__mark { display: inline-flex; align-items: center; gap: 12px; font-family: var(--font-display); font-size: 22px; }
+@media (max-width: 380px) { .site-header__mark-text, .menu__mark { font-size: 19px; } }
+@media (prefers-reduced-motion: reduce) { .mark-gate i { transition: none; transform: none !important; } }
