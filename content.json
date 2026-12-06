@@ -471,65 +471,101 @@
       "group": "Languages",
       "items": [
         "Python",
-        "TypeScript",
-        "JavaScript",
-        "Kotlin",
         "Java",
+        "C++",
+        "Go",
+        "Rust",
+        "JavaScript",
+        "TypeScript",
         "SQL",
         "Bash"
       ]
     },
     {
-      "group": "ML & AI",
+      "group": "Frameworks",
       "items": [
-        "PyTorch",
-        "TensorFlow",
-        "Keras",
-        "scikit-learn",
-        "Transformers",
-        "LangGraph",
-        "RAG",
-        "LightGBM",
-        "Albumentations"
-      ]
-    },
-    {
-      "group": "Backend & Web",
-      "items": [
-        "FastAPI",
-        "Pydantic",
+        "React",
         "Node.js",
         "Express",
-        "Next.js",
-        "React",
-        "Prisma",
-        "Drizzle ORM",
-        "Playwright"
+        "FastAPI",
+        "Flask",
+        "Django",
+        "Spring Boot",
+        "Hibernate",
+        "GraphQL",
+        "LangGraph",
+        "Streamlit"
       ]
     },
     {
-      "group": "Data",
+      "group": "Machine Learning",
+      "items": [
+        "TensorFlow",
+        "Keras",
+        "PyTorch",
+        "scikit-learn",
+        "pandas",
+        "NumPy",
+        "Jupyter",
+        "MLflow",
+        "Kubeflow"
+      ]
+    },
+    {
+      "group": "AI Engineering",
+      "items": [
+        "Generative AI",
+        "LLM applications",
+        "AI agents",
+        "pgvector",
+        "Pinecone",
+        "hybrid search",
+        "reranking",
+        "LLM evals"
+      ]
+    },
+    {
+      "group": "Data Engineering",
+      "items": [
+        "Kafka",
+        "Spark (PySpark)",
+        "Airflow",
+        "ETL/ELT pipelines",
+        "data ingestion"
+      ]
+    },
+    {
+      "group": "Databases",
       "items": [
         "MySQL",
         "PostgreSQL",
+        "MongoDB",
         "SQLite",
-        "Redis",
-        "SQLAlchemy",
-        "pandas",
-        "NumPy"
+        "Redis"
       ]
     },
     {
-      "group": "Infra & Deploy",
+      "group": "Cloud & DevOps",
       "items": [
+        "AWS (EC2, S3, Lambda, RDS)",
         "Docker",
-        "Docker Compose",
-        "GitHub Actions",
-        "Cloudflare Workers",
-        "Azure",
-        "Render",
-        "Hugging Face Spaces",
-        "Streamlit"
+        "Kubernetes",
+        "Terraform",
+        "Jenkins"
+      ]
+    },
+    {
+      "group": "QA & Monitoring",
+      "items": [
+        "Pytest",
+        "JUnit",
+        "Mockito",
+        "Selenium",
+        "load testing",
+        "Prometheus",
+        "Grafana",
+        "Datadog",
+        "performance profiling"
       ]
     }
   ]
